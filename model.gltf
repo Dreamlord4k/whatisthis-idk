@@ -1,0 +1,193 @@
+{
+    "asset": {
+        "generator": "Noesis",
+        "version": "2.0"
+    },
+    "scene": 0,
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "rdmobj00_noesis_meshnode_0000",
+            "translation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "scale": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "mesh": 0
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 1,
+                        "NORMAL": 2,
+                        "TANGENT": 3,
+                        "TEXCOORD_0": 4
+                    },
+                    "indices": 0,
+                    "material": 0,
+                    "mode": 4
+                }
+            ],
+            "name": "rdmobj00"
+        }
+    ],
+    "materials": [
+        {
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    0.698038995265960693359375,
+                    0.698038995265960693359375,
+                    0.698038995265960693359375,
+                    1.0
+                ],
+                "metallicFactor": 0.0
+            },
+            "name": "object_0"
+        }
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "byteOffset": 0,
+            "componentType": 5123,
+            "count": 10218,
+            "max": [
+                2347
+            ],
+            "min": [
+                0
+            ],
+            "type": "SCALAR"
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 2348,
+            "max": [
+                0.531778991222381591796875,
+                0.999998986721038818359375,
+                0.6329920291900634765625
+            ],
+            "min": [
+                -0.531778991222381591796875,
+                -1.0,
+                -0.632991015911102294921875
+            ],
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 2348,
+            "max": [
+                0.99999797344207763671875,
+                0.99999797344207763671875,
+                1.0
+            ],
+            "min": [
+                -0.99999797344207763671875,
+                -0.99999797344207763671875,
+                -1.0
+            ],
+            "type": "VEC3"
+        },
+        {
+            "bufferView": 3,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 2348,
+            "max": [
+                1.0,
+                1.0,
+                0.999997675418853759765625,
+                1.0
+            ],
+            "min": [
+                -1.0,
+                -1.0,
+                -0.999997675418853759765625,
+                -1.0
+            ],
+            "type": "VEC4"
+        },
+        {
+            "bufferView": 4,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 2348,
+            "max": [
+                0.81383800506591796875,
+                0.9963970184326171875
+            ],
+            "min": [
+                0.00381099991500377655029296875,
+                0.009004999883472919464111328125
+            ],
+            "type": "VEC2"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 20436,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 20436,
+            "byteLength": 28176,
+            "byteStride": 12,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 48612,
+            "byteLength": 28176,
+            "byteStride": 12,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 76788,
+            "byteLength": 37568,
+            "byteStride": 16,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 114356,
+            "byteLength": 18784,
+            "byteStride": 8,
+            "target": 34962
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 133140,
+            "uri": "model0.bin"
+        }
+    ]
+}
